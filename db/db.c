@@ -2,6 +2,8 @@
 #include<stdio.h>
 #include<threads.h>
 
+#include "uthash.h"
+
 FILE *db = NULL;
 
 void get_db(){
